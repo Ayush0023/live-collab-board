@@ -27,5 +27,5 @@ WORKDIR /app/server
 COPY --from=build /app/server ./
 COPY --from=build /app/client/dist /app/client/dist
 EXPOSE 4000
-# Apply any new migrations, then start.
-CMD ["sh", "-c", "npx prisma migrate deploy && node dist/index.js"]
+# Apply any new migrations (and reload demo data if SEED_DEMO_ON_START=true), then start.
+CMD ["sh", "scripts/start.sh"]

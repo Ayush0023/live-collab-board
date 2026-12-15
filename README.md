@@ -154,7 +154,7 @@ The server can serve the built React app itself, so the whole thing is **one web
    - `DATABASE_URL` = your Neon connection string
    - `JWT_SECRET` = a random string of 32+ characters
    - `CLIENT_ORIGIN` = your Render URL, e.g. `https://live-collab-board.onrender.com`
-4. Deploy. For demo data, open the Render shell and run `cd server && npm run db:seed`.
+4. Deploy. For demo data, either open the Render shell and run `cd server && npm run db:seed`, or set `SEED_DEMO_ON_START=true` so the demo users and boards are reloaded each time the service starts (handy on the free plan, which has no shell). With Docker on Render, leave the Docker Command empty so the image's `scripts/start.sh` runs.
 
 Free Render services sleep after about 15 minutes without visits, so the first visit after a break takes a little while to wake up.
 
@@ -172,6 +172,7 @@ Free Render services sleep after about 15 minutes without visits, so the first v
 | `CROSS_SITE_COOKIES` | `true` only when front end and API are on different sites |
 | `COOKIE_SECURE` | `false` to run the production build over plain http (local Docker) |
 | `CLIENT_DIST` | Where the built React app is (default `../client/dist`) |
+| `SEED_DEMO_ON_START` | `true` to reload the demo data on every start (Docker image only) |
 
 ## API overview
 
