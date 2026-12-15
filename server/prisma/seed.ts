@@ -10,7 +10,7 @@ const STEP = 1024;
 const day = (n: number) => new Date(Date.now() + n * 864e5);
 
 const USERS = [
-  { username: "demo", name: "Ayush", email: "demo@example.com", avatarColor: "#2ee6a6" },
+  { username: "demo", name: "Demo User", email: "demo@example.com", avatarColor: "#2ee6a6" },
   { username: "aarav", name: "Aarav Sharma", email: "aarav@example.com", avatarColor: "#38bdf8" },
   { username: "neha", name: "Neha Mehta", email: "neha@example.com", avatarColor: "#a78bfa" },
   { username: "priya", name: "Priya Joshi", email: "priya@example.com", avatarColor: "#f472b6" },

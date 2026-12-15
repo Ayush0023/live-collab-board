@@ -38,7 +38,7 @@ const db = {
 
 function seed() {
   const U = [
-    ["demo", "Ayush", "#2ee6a6"],
+    ["demo", "Demo User", "#2ee6a6"],
     ["aarav", "Aarav Sharma", "#38bdf8"],
     ["neha", "Neha Mehta", "#a78bfa"],
     ["priya", "Priya Joshi", "#f472b6"],
