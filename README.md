@@ -1,5 +1,8 @@
 # Live Collab Board
 
+**Live demo:** https://live-collab-board.onrender.com  
+Demo login: `demo` / `demo1234`
+
 A real-time team task board, like a small Trello. Several people open the same board, and when one of them drags a card from **To do** to **In progress**, everyone else sees it move within a moment, without refreshing.
 
 Built with **React + TypeScript**, **Node.js / Express + Socket.IO**, **PostgreSQL + Prisma**. Dark and light themes ("Emerald Glass" design).
